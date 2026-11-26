@@ -3,13 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Informativa sulla Privacy di Guardio</title>
+    <title>Guardio - Privacy Policy</title>
     <style>
-        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; white-space: pre-line; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+            color: #333;
+        }
+        .lang-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .lang-btn {
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            padding: 5px 10px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #475569;
+            cursor: pointer;
+        }
+        .lang-btn.active {
+            background: #2563eb;
+            border-color: #2563eb;
+            color: #ffffff;
+        }
+        .policy-content {
+            display: none;
+            white-space: pre-line;
+        }
+        .policy-content.active {
+            display: block;
+        }
     </style>
 </head>
 <body>
-Informativa sulla Privacy di Guardio
+
+    <div class="lang-bar">
+        <button class="lang-btn" data-lang="it" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" data-lang="es" onclick="setLang('es')">ES</button>
+        <button class="lang-btn" data-lang="de" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" data-lang="ru" onclick="setLang('ru')">RU</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLang('zh')">ZH</button>
+    </div>
+
+    <!-- ITALIANO -->
+    <div id="policy-it" class="policy-content">Informativa sulla Privacy di Guardio
 Ultimo aggiornamento: 5 Novembre 2026
 
 Benvenuto in Guardio. La presente Informativa sulla Privacy spiega come raccogliamo, utilizziamo e proteggiamo le informazioni quando utilizzi la nostra applicazione mobile. Guardio è progettata con un approccio incentrato sulla privacy, limitando la raccolta dei dati al minimo indispensabile per il funzionamento del servizio.
@@ -19,12 +68,9 @@ Guardio non richiede la registrazione di un account tradizionale con nome, cogno
 
 Dati dei beni e documenti: Immagini di scontrini, ricevute, fatture, e dettagli associati (nomi dei prodotti, prezzi, date di acquisto, mesi di garanzia).
 
-
 Dati dei veicoli e contatti: Targhe dei veicoli per la gestione delle scadenze (bollo, revisione, assicurazione) e numeri di telefono di servizio inseriti dall'utente (es. carro attrezzi).
 
-
 Dati di sincronizzazione: Un codice identificativo univoco ("Codice Famiglia") generato per permettere la sincronizzazione dei dati su più dispositivi della stessa cerchia familiare.
-
 
 Questi dati vengono utilizzati esclusivamente per fornire i servizi dell'app (notifiche di scadenza, archivio documenti, gestione garage) e non vengono mai utilizzati per finalità di profilazione pubblicitaria o venduti a terzi.
 
@@ -36,9 +82,7 @@ L'app Guardio offre una funzione facoltativa di lettura intelligente degli scont
 
 Bring Your Own Key (BYOK): Questa funzionalità opera esclusivamente se decidi di inserire la tua chiave API personale di Google Gemini.
 
-
 Nessun trattamento sui nostri server: Quando utilizzi questa funzione, l'immagine dello scontrino viene inviata direttamente dal tuo dispositivo ai server di Google Gemini tramite la tua chiave API. Guardio non elabora queste immagini sui propri server, non conserva le risposte dell'IA a scopo di addestramento e non si assume la responsabilità del trattamento dei dati effettuato dal fornitore dell'API (Google). Ti invitiamo a consultare la Privacy Policy di Google Gemini per ulteriori dettagli.
-
 
 4. Condivisione dei dati
 I tuoi dati sono privati. Vengono condivisi esclusivamente con altri utenti se, e solo se, decidi volontariamente di condividere con loro il tuo "Codice Famiglia". Non condividiamo, vendiamo o affittiamo i tuoi dati personali a terze parti commerciali.
@@ -51,11 +95,310 @@ Hai il diritto di accedere, modificare o richiedere l'eliminazione dei dati che 
 
 Cancellazione autonoma: Puoi eliminare i singoli elementi, i veicoli e gli scontrini in qualsiasi momento spostandoli nel Cestino dell'app e procedendo all'eliminazione definitiva. Questo rimuoverà i dati dai server cloud.
 
-
 Diritto all'oblio: Per richiedere la rimozione completa e definitiva di ogni traccia dei tuoi dati, o del tuo intero gruppo familiare, dal nostro database cloud, puoi inviare una richiesta formale via email.
 
-
 7. Contatti
-Per qualsiasi domanda riguardante la presente Informativa sulla Privacy o per esercitare i tuoi diritti sui dati, puoi contattarci al seguente indirizzo email ufficiale:support.guardio.app@gmail.com
+Per qualsiasi domanda riguardante la presente Informativa sulla Privacy o per esercitare i tuoi diritti sui dati, puoi contattarci al seguente indirizzo email ufficiale: support.guardio.app@gmail.com</div>
+
+    <!-- ENGLISH -->
+    <div id="policy-en" class="policy-content">Guardio Privacy Policy
+Last updated: November 5, 2026
+
+Welcome to Guardio. This Privacy Policy explains how we collect, use, and protect information when you use our mobile application. Guardio is designed with a privacy-first approach, limiting data collection to the strict minimum required for the service to function.
+
+1. Data Collected and Purpose of Processing
+Guardio does not require registering a traditional account with your first name, last name, or personal email address. However, to provide storage and reminder features, we collect the data you voluntarily enter into the app:
+
+Item and document data: Images of receipts, invoices, and associated details (product names, prices, purchase dates, warranty months).
+
+Vehicle and contact data: Vehicle license plates for managing deadlines (road tax, inspection, insurance) and service phone numbers entered by the user (e.g., roadside assistance).
+
+Synchronization data: A unique identification code ("Family Key") generated to allow data synchronization across multiple devices within the same family group.
+
+This data is used exclusively to provide the app's services (expiration notifications, document archive, garage management) and is never used for advertising profiling or sold to third parties.
+
+2. Data Storage (Supabase)
+Entered data and uploaded files (images and PDFs) are securely transmitted and stored on cloud servers provided by Supabase, our database infrastructure provider. Supabase adopts industry-standard security measures to protect information from unauthorized access.
+
+3. Artificial Intelligence and Receipt Analysis (BYOK Mode)
+The Guardio app offers an optional smart receipt-reading feature powered by Artificial Intelligence.
+
+Bring Your Own Key (BYOK): This feature operates exclusively if you choose to enter your personal Google Gemini API key.
+
+No processing on our servers: When you use this feature, the receipt image is sent directly from your device to Google Gemini servers using your API key. Guardio does not process these images on its own servers, does not retain AI responses for training purposes, and assumes no responsibility for data processing carried out by the API provider (Google). Please refer to the Google Gemini Privacy Policy for further details.
+
+4. Data Sharing
+Your data is private. It is shared exclusively with other users if, and only if, you voluntarily choose to share your "Family Key" with them. We do not share, sell, or rent your personal data to commercial third parties.
+
+5. Payment and Subscription Data
+The application is currently provided free of charge. Guardio does not request, process, or store any financial data, credit card numbers, or banking information.
+
+6. Your Rights and Data Deletion
+You have the right to access, modify, or request the deletion of the data you have entered into the app.
+
+Self-service deletion: You can delete individual items, vehicles, and receipts at any time by moving them to the app's Trash and permanently deleting them. This will remove the data from the cloud servers.
+
+Right to be forgotten: To request the complete and permanent removal of all traces of your data, or your entire family group, from our cloud database, you can send a formal request via email.
+
+7. Contact
+For any questions regarding this Privacy Policy or to exercise your data rights, you can contact us at the following official email address: support.guardio.app@gmail.com</div>
+
+    <!-- FRANÇAIS -->
+    <div id="policy-fr" class="policy-content">Politique de Confidentialité de Guardio
+Dernière mise à jour : 5 novembre 2026
+
+Bienvenue sur Guardio. La présente Politique de Confidentialité explique comment nous collectons, utilisons et protégeons les informations lorsque vous utilisez notre application mobile. Guardio est conçue selon une approche axée sur la confidentialité, limitant la collecte des données au strict minimum nécessaire au fonctionnement du service.
+
+1. Données collectées et finalités du traitement
+Guardio ne nécessite pas la création d'un compte traditionnel avec nom, prénom ou adresse e-mail personnelle. Toutefois, afin de fournir les fonctionnalités d'archivage et de rappel, nous collectons les données que vous saisissez volontairement dans l'application :
+
+Données des biens et documents : Images de tickets de caisse, reçus, factures et détails associés (noms des produits, prix, dates d'achat, mois de garantie).
+
+Données des véhicules et contacts : Plaques d'immatriculation des véhicules pour la gestion des échéances (taxe, contrôle technique, assurance) et numéros de téléphone de service saisis par l'utilisateur (ex. dépanneuse).
+
+Données de synchronisation : Un code d'identification unique (« Clé Famille ») généré pour permettre la synchronisation des données sur plusieurs appareils d'un même cercle familial.
+
+Ces données sont utilisées exclusivement pour fournir les services de l'application (notifications d'échéance, archive de documents, gestion du garage) et ne sont jamais utilisées à des fins de profilage publicitaire ni vendues à des tiers.
+
+2. Stockage des données (Supabase)
+Les données saisies et les fichiers téléchargés (images et PDF) sont transmis de manière sécurisée et stockés sur les serveurs cloud fournis par Supabase, notre fournisseur d'infrastructure de base de données. Supabase applique des normes de sécurité industrielles pour protéger les informations contre tout accès non autorisé.
+
+3. Intelligence Artificielle et Analyse des Reçus (Mode BYOK)
+L'application Guardio propose une fonction facultative de lecture intelligente des reçus par Intelligence Artificielle.
+
+Bring Your Own Key (BYOK) : Cette fonctionnalité opère exclusivement si vous décidez de saisir votre propre clé API personnelle Google Gemini.
+
+Aucun traitement sur nos serveurs : Lorsque vous utilisez cette fonction, l'image du reçu est envoyée directement depuis votre appareil vers les serveurs de Google Gemini via votre clé API. Guardio ne traite pas ces images sur ses propres serveurs, ne conserve pas les réponses de l'IA à des fins d'entraînement et décline toute responsabilité quant au traitement des données effectué par le fournisseur de l'API (Google). Nous vous invitons à consulter la Politique de Confidentialité de Google Gemini pour plus de détails.
+
+4. Partage des données
+Vos données sont privées. Elles sont partagées exclusivement avec d'autres utilisateurs si, et seulement si, vous décidez volontairement de partager votre « Clé Famille » avec eux. Nous ne partageons, ne vendons ni ne louons vos données personnelles à des tiers commerciaux.
+
+5. Données de paiement et abonnements
+Actuellement, l'application est fournie gratuitement. Guardio ne demande, ne traite et ne stocke aucune donnée financière, numéro de carte bancaire ou information bancaire.
+
+6. Vos droits et la suppression des données
+Vous avez le droit d'accéder aux données que vous avez saisies dans l'application, de les modifier ou d'en demander la suppression.
+
+Suppression autonome : Vous pouvez supprimer les éléments individuels, les véhicules et les reçus à tout moment en les déplaçant dans la Corbeille de l'application et en procédant à leur suppression définitive. Cela supprimera les données des serveurs cloud.
+
+Droit à l'oubli : Pour demander la suppression complète et définitive de toute trace de vos données, ou de l'ensemble de votre groupe familial, de notre base de données cloud, vous pouvez envoyer une demande formelle par e-mail.
+
+7. Contact
+Pour toute question concernant la présente Politique de Confidentialité ou pour exercer vos droits sur vos données, vous pouvez nous contacter à l'adresse e-mail officielle suivante : support.guardio.app@gmail.com</div>
+
+    <!-- ESPAÑOL -->
+    <div id="policy-es" class="policy-content">Política de Privacidad de Guardio
+Última actualización: 5 de noviembre de 2026
+
+Bienvenido a Guardio. La presente Política de Privacidad explica cómo recopilamos, utilizamos y protegemos la información cuando utilizas nuestra aplicación móvil. Guardio está diseñada con un enfoque centrado en la privacidad, limitando la recopilación de datos al mínimo indispensable para el funcionamiento del servicio.
+
+1. Datos recopilados y finalidad del tratamiento
+Guardio no requiere el registro de una cuenta tradicional con nombre, apellido o dirección de correo electrónico personal. Sin embargo, para ofrecer las funciones de archivo y recordatorio, recopilamos los datos que introduces voluntariamente en la aplicación:
+
+Datos de bienes y documentos: Imágenes de tickets, recibos, facturas y detalles asociados (nombres de productos, precios, fechas de compra, meses de garantía).
+
+Datos de vehículos y contactos: Matrículas de vehículos para la gestión de vencimientos (impuesto de circulación, inspección técnica, seguro) y números de teléfono de servicio introducidos por el usuario (ej. grúa).
+
+Datos de sincronización: Un código de identificación único («Clave Familiar») generado para permitir la sincronización de datos en varios dispositivos del mismo grupo familiar.
+
+Estos datos se utilizan exclusivamente para prestar los servicios de la aplicación (notificaciones de vencimiento, archivo de documentos, gestión de garaje) y nunca se utilizan con fines de perfilado publicitario ni se venden a terceros.
+
+2. Almacenamiento de datos (Supabase)
+Los datos introducidos y los archivos cargados (imágenes y PDF) se transmiten de forma segura y se almacenan en servidores en la nube proporcionados por Supabase, nuestro proveedor de infraestructura de bases de datos. Supabase adopta estándares de seguridad industriales para proteger la información contra accesos no autorizados.
+
+3. Inteligencia Artificial y Análisis de Tickets (Modalidad BYOK)
+La aplicación Guardio ofrece una función opcional de lectura inteligente de tickets mediante Inteligencia Artificial.
+
+Bring Your Own Key (BYOK): Esta funcionalidad opera exclusivamente si decides introducir tu clave API personal de Google Gemini.
+
+Sin tratamiento en nuestros servidores: Cuando utilizas esta función, la imagen del ticket se envía directamente desde tu dispositivo a los servidores de Google Gemini mediante tu clave API. Guardio no procesa estas imágenes en sus propios servidores, no conserva las respuestas de la IA con fines de entrenamiento y no asume responsabilidad alguna por el tratamiento de datos realizado por el proveedor de la API (Google). Te invitamos a consultar la Política de Privacidad de Google Gemini para más detalles.
+
+4. Compartición de datos
+Tus datos son privados. Se comparten exclusivamente con otros usuarios si, y solo si, decides voluntariamente compartir con ellos tu «Clave Familiar». No compartimos, vendemos ni alquilamos tus datos personales a terceros comerciales.
+
+5. Datos de pago y suscripciones
+Actualmente la aplicación se ofrece de forma gratuita. Guardio no solicita, procesa ni almacena ningún dato financiero, número de tarjeta de crédito ni información bancaria.
+
+6. Tus derechos y eliminación de datos
+Tienes derecho a acceder, modificar o solicitar la eliminación de los datos que has introducido en la aplicación.
+
+Eliminación autónoma: Puedes eliminar los elementos individuales, vehículos y recibos en cualquier momento moviéndolos a la Papelera de la aplicación y procediendo a su eliminación definitiva. Esto eliminará los datos de los servidores en la nube.
+
+Derecho al olvido: Para solicitar la eliminación completa y definitiva de cualquier rastro de tus datos, o de todo tu grupo familiar, de nuestra base de datos en la nube, puedes enviar una solicitud formal por correo electrónico.
+
+7. Contacto
+Para cualquier consulta sobre la presente Política de Privacidad o para ejercer tus derechos sobre los datos, puedes contactarnos en la siguiente dirección de correo electrónico oficial: support.guardio.app@gmail.com</div>
+
+    <!-- DEUTSCH -->
+    <div id="policy-de" class="policy-content">Datenschutzerklärung von Guardio
+Letzte Aktualisierung: 5. November 2026
+
+Willkommen bei Guardio. Diese Datenschutzerklärung erläutert, wie wir Informationen erfassen, verwenden und schützen, wenn Sie unsere mobile Anwendung nutzen. Guardio wurde mit einem konsequenten Fokus auf Datenschutz entwickelt und beschränkt die Datenerfassung auf das für den Betrieb des Dienstes erforderliche Minimum.
+
+1. Erhobene Daten und Zweck der Verarbeitung
+Guardio erfordert keine Registrierung eines herkömmlichen Benutzerkontos mit Vorname, Nachname oder persönlicher E-Mail-Adresse. Um jedoch die Archivierungs- und Erinnerungsfunktionen bereitzustellen, erfassen wir die Daten, die Sie freiwillig in der App eingeben:
+
+Daten zu Gegenständen und Dokumenten: Bilder von Kassenbons, Quittungen, Rechnungen sowie zugehörige Details (Produktnamen, Preise, Kaufdaten, Garantiemonate).
+
+Fahrzeug- und Kontaktdaten: Fahrzeugkennzeichen zur Verwaltung von Fristen (Kfz-Steuer, Hauptuntersuchung, Versicherung) sowie vom Nutzer eingegebene Servicetelefonnummern (z. B. Pannendienst).
+
+Synchronisierungsdaten: Ein eindeutiger Identifikationscode („Familienschlüssel“), der generiert wird, um die Datensynchronisierung auf mehreren Geräten derselben Familiengruppe zu ermöglichen.
+
+Diese Daten werden ausschließlich zur Bereitstellung der App-Funktionen (Ablaufbenachrichtigungen, Dokumentenarchiv, Garagenverwaltung) verwendet und niemals für Werbeprofilierung genutzt oder an Dritte verkauft.
+
+2. Datenspeicherung (Supabase)
+Eingegebene Daten und hochgeladene Dateien (Bilder und PDFs) werden sicher übertragen und auf Cloud-Servern von Supabase, unserem Datenbank-Infrastrukturanbieter, gespeichert. Supabase wendet branchenübliche Sicherheitsstandards an, um Informationen vor unbefugtem Zugriff zu schützen.
+
+3. Künstliche Intelligenz und Beleg-Analyse (BYOK-Modus)
+Die Guardio-App bietet eine optionale Funktion zur intelligenten Belegerkennung mithilfe künstlicher Intelligenz.
+
+Bring Your Own Key (BYOK): Diese Funktion arbeitet ausschließlich dann, wenn Sie sich entscheiden, Ihren persönlichen Google Gemini API-Schlüssel einzugeben.
+
+Keine Verarbeitung auf unseren Servern: Wenn Sie diese Funktion nutzen, wird das Bild des Belegs direkt von Ihrem Gerät über Ihren API-Schlüssel an die Server von Google Gemini gesendet. Guardio verarbeitet diese Bilder nicht auf eigenen Servern, speichert keine KI-Antworten zu Trainingszwecken und übernimmt keine Verantwortung für die Datenverarbeitung durch den API-Anbieter (Google). Weitere Einzelheiten entnehmen Sie bitte der Datenschutzerklärung von Google Gemini.
+
+4. Weitergabe von Daten
+Ihre Daten sind privat. Sie werden ausschließlich dann mit anderen Nutzern geteilt, wenn Sie sich freiwillig dazu entschließen, Ihren „Familienschlüssel“ an diese weiterzugeben. Wir geben Ihre personenbezogenen Daten nicht an kommerzielle Dritte weiter und verkaufen oder vermieten sie nicht.
+
+5. Zahlungs- und Abonnementdaten
+Derzeit wird die Anwendung kostenlos zur Verfügung gestellt. Guardio erfragt, verarbeitet und speichert keinerlei Finanzdaten, Kreditkartennummern oder Bankinformationen.
+
+6. Ihre Rechte und Datenlöschung
+Sie haben das Recht, auf die von Ihnen in der App eingegebenen Daten zuzugreifen, sie zu ändern oder deren Löschung zu verlangen.
+
+Selbstständige Löschung: Sie können einzelne Artikel, Fahrzeuge und Belege jederzeit löschen, indem Sie diese in den Papierkorb der App verschieben und endgültig löschen. Dadurch werden die Daten von den Cloud-Servern entfernt.
+
+Recht auf Vergessenwerden: Um die vollständige und endgültige Entfernung aller Spuren Ihrer Daten oder Ihrer gesamten Familiengruppe aus unserer Cloud-Datenbank zu beantragen, können Sie eine formelle Anfrage per E-Mail senden.
+
+7. Kontakt
+Bei Fragen zu dieser Datenschutzerklärung oder zur Ausübung Ihrer Datenschutzrechte erreichen Sie uns unter folgender offizieller E-Mail-Adresse: support.guardio.app@gmail.com</div>
+
+    <!-- РУССКИЙ -->
+    <div id="policy-ru" class="policy-content">Политика конфиденциальности Guardio
+Последнее обновление: 5 ноября 2026 г.
+
+Добро пожаловать в Guardio. Настоящая Политика конфиденциальности объясняет, как мы собираем, используем и защищаем информацию при использовании нашего мобильного приложения. Guardio разработано с акцентом на конфиденциальность и ограничивает сбор данных необходимым минимумом для работы сервиса.
+
+1. Собираемые данные и цели обработки
+Guardio не требует регистрации обычной учетной записи с указанием имени, фамилии или личного адреса электронной почты. Однако для работы функций хранения и напоминаний мы собираем данные, которые вы добровольно вводите в приложение:
+
+Данные о товарах и документах: изображения чеков, квитанций, счетов и связанные с ними сведения (названия товаров, цены, даты покупки, срок гарантии в месяцах).
+
+Данные о транспортных средствах и контактах: регистрационные номера автомобилей для контроля сроков (транспортный налог, техосмотр, страховка) и сервисные телефонные номера, добавленные пользователем (например, эвакуатор).
+
+Данные синхронизации: уникальный идентификационный код («Семейный ключ»), создаваемый для синхронизации данных между несколькими устройствами одной семьи.
+
+Эти данные используются исключительно для предоставления функций приложения (уведомления об истечении сроков, архив документов, управление гаражом) и никогда не используются для рекламного профилирования и не продаются третьим лицам.
+
+2. Хранение данных (Supabase)
+Введенные данные и загруженные файлы (изображения и PDF) передаются по защищенному каналу и хранятся на облачных серверах Supabase — нашего поставщика инфраструктуры баз данных. Supabase применяет отраслевые стандарты безопасности для защиты информации от несанкционированного доступа.
+
+3. Искусственный интеллект и анализ чеков (режим BYOK)
+Приложение Guardio предлагает дополнительную функцию интеллектуального распознавания чеков с помощью искусственного интеллекта.
+
+Bring Your Own Key (BYOK): эта функция работает исключительно в том случае, если вы решите ввести свой личный API-ключ Google Gemini.
+
+Отсутствие обработки на наших серверах: при использовании этой функции изображение чека отправляется напрямую с вашего устройства на серверы Google Gemini с использованием вашего API-ключа. Guardio не обрабатывает эти изображения на собственных серверах, не сохраняет ответы ИИ для обучения моделей и не несет ответственности за обработку данных, осуществляемую поставщиком API (Google). Подробную информацию смотрите в Политике конфиденциальности Google Gemini.
+
+4. Передача данных
+Ваши данные конфиденциальны. Они становятся доступны другим пользователям исключительно в том случае, если вы добровольно передадите им свой «Семейный ключ». Мы не передаем, не продаем и не сдаем в аренду ваши персональные данные коммерческим третьим лицам.
+
+5. Платежные данные и подписки
+В настоящее время приложение предоставляется бесплатно. Guardio не запрашивает, не обрабатывает и не хранит финансовые данные, номера банковских карт или банковскую информацию.
+
+6. Ваши права и удаление данных
+Вы имеете право на доступ, изменение или запрос на удаление данных, внесенных вами в приложение.
+
+Самостоятельное удаление: вы можете в любой момент удалить отдельные товары, транспортные средства и чеки, переместив их в Корзину приложения и выполнив окончательное удаление. Это удалит данные с облачных серверов.
+
+Право на забвение: чтобы запросить полное и безвозвратное удаление всех следов ваших данных или всей вашей семейной группы из нашей облачной базы данных, вы можете отправить официальный запрос по электронной почте.
+
+7. Контакты
+По любым вопросам, касающимся настоящей Политики конфиденциальности, или для реализации ваших прав в отношении данных вы можете связаться с нами по официальному адресу электронной почты: support.guardio.app@gmail.com</div>
+
+    <!-- 中文 -->
+    <div id="policy-zh" class="policy-content">Guardio 隐私政策
+最后更新日期：2026年11月5日
+
+欢迎使用 Guardio。本隐私政策旨在说明当您使用我们的移动应用程序时，我们如何收集、使用和保护您的信息。Guardio 采用隐私优先的设计理念，仅收集维持服务运行所必需的最少数据。
+
+1. 收集的数据及处理目的
+Guardio 不需要您使用姓名或个人电子邮箱注册传统账户。但为了提供存储和提醒功能，我们会收集您自愿在应用中输入的数据：
+
+物品与单据数据：购物小票、收据、发票的图片及相关信息（商品名称、价格、购买日期、保修月数）。
+
+车辆与联系人数据：用于管理到期提醒（车船税、年检、保险）的车辆牌照号码，以及用户自行输入的服务电话号码（例如道路救援电话）。
+
+同步数据：为实现同一家庭成员多台设备间数据同步而生成的唯一识别码（“家庭密钥”）。
+
+上述数据仅用于提供本应用的核心服务（到期通知、文档归档、车库管理），绝不用于广告画像分析，也不会出售给任何第三方。
+
+2. 数据存储（Supabase）
+您输入的数据及上传的文件（图片和 PDF）均通过加密方式传输，并存储在我们的数据库基础设施提供商 Supabase 提供的云服务器上。Supabase 采用行业标准的安全措施，防止信息遭到未经授权的访问。
+
+3. 人工智能与小票分析（BYOK 模式）
+Guardio 应用提供可选的人工智能小票智能识别功能。
+
+自带密钥（BYOK）：仅当您选择输入个人的 Google Gemini API 密钥时，此功能才会启用。
+
+不在我们的服务器上处理：使用此功能时，小票图片会通过您的 API 密钥直接从您的设备发送至 Google Gemini 服务器。Guardio 不会在自有服务器上处理这些图片，不会保留 AI 回复用于模型训练，也不对 API 提供商（Google）的数据处理承担责任。详情请参阅 Google Gemini 隐私政策。
+
+4. 数据共享
+您的数据完全私密。仅当您自愿将“家庭密钥”分享给其他用户时，数据才会在你们之间共享。我们不会向任何商业第三方共享、出售或出租您的个人数据。
+
+5. 支付与订阅数据
+目前本应用免费提供。Guardio 不会索取、处理或存储任何财务数据、信用卡号或银行账户信息。
+
+6. 您的权利与数据删除
+您有权访问、修改或请求删除您在应用中输入的数据。
+
+自主删除：您可以随时将单个物品、车辆或小票移至应用内的“回收站”并进行彻底删除，此操作将从云服务器中移除相应数据。
+
+被遗忘权：如需申请从我们的云数据库中彻底、永久地删除您的所有数据痕迹或整个家庭组的全部数据，您可以通过电子邮件向我们发送正式请求。
+
+7. 联系方式
+如对本隐私政策有任何疑问，或希望行使您的数据权利，请通过以下官方电子邮箱与我们联系：support.guardio.app@gmail.com</div>
+
+    <script>
+        const supportedLangs = ['it', 'en', 'fr', 'es', 'de', 'ru', 'zh'];
+
+        const titles = {
+            it: 'Informativa sulla Privacy di Guardio',
+            en: 'Guardio Privacy Policy',
+            fr: 'Politique de Confidentialité de Guardio',
+            es: 'Política de Privacidad de Guardio',
+            de: 'Datenschutzerklärung von Guardio',
+            ru: 'Политика конфиденциальности Guardio',
+            zh: 'Guardio 隐私政策'
+        };
+
+        function normalizeLang(raw) {
+            if (!raw) return null;
+            const short = raw.toLowerCase().split('-')[0].split('_')[0];
+            return supportedLangs.includes(short) ? short : null;
+        }
+
+        function setLang(lang) {
+            const chosen = supportedLangs.includes(lang) ? lang : 'en';
+            document.documentElement.lang = chosen;
+            document.title = titles[chosen] || 'Guardio Privacy Policy';
+
+            document.querySelectorAll('.policy-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            const target = document.getElementById('policy-' + chosen);
+            if (target) target.classList.add('active');
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-lang') === chosen);
+            });
+        }
+
+        (function init() {
+            const params = new URLSearchParams(window.location.search);
+            const urlLang = normalizeLang(params.get('lang'));
+            const browserLang = normalizeLang(navigator.language || navigator.userLanguage);
+            setLang(urlLang || browserLang || 'en');
+        })();
+    </script>
 </body>
 </html>
